@@ -1,0 +1,22 @@
+# secrets - never commit
+.env
+*.env
+!.env.example
+
+# Python / Django
+__pycache__/
+*.pyc
+venv/
+.venv/
+backend/db.sqlite3
+backend/staticfiles/
+
+# Node / Vite
+node_modules/
+frontend/dist/
+
+# Editors / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
