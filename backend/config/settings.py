@@ -116,6 +116,7 @@ CACHES = {"default": {"BACKEND": "django.core.cache.backends.locmem.LocMemCache"
 
 # ---- External API configuration (secrets stay on the server) ----
 ORS_API_KEY = os.environ.get("ORS_API_KEY", "")
+WEATHERAPI_KEY = os.environ.get("WEATHERAPI_KEY", "")
 ORS_PROFILE = os.environ.get("ORS_PROFILE", "driving-hgv")
 NOMINATIM_USER_AGENT = os.environ.get(
     "NOMINATIM_USER_AGENT", "weather-aware-truck-routing/1.0 (set NOMINATIM_USER_AGENT)"
