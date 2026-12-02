@@ -359,6 +359,6 @@ def ping():
         logger.exception("Open-Meteo health check failed")
         status = "unavailable"
 
-    cache.set("om:ping", status, 60)
+    cache.set("om:ping", status, 21600)
 
     return status
